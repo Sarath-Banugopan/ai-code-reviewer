@@ -34,6 +34,9 @@ def get_all_pull_requests(
     return db.query(PullRequest).all()
 
 
+get_pull_requests = get_all_pull_requests
+
+
 def update_review_status(
     db: Session,
     pull_request_id: int,
