@@ -154,8 +154,9 @@ export const App: React.FC = () => {
   const selectedRepo = selectedPr ? repositories.find((r) => r.id === selectedPr.repository_id) : undefined;
 
   return (
-    <div className="min-h-screen bg-canvas-default text-fg-default flex flex-col font-sans">
-      <Navbar onRefreshAll={() => fetchAllData(true)} isRefreshing={refreshing} />
+    <div className="min-h-screen p-3 sm:p-6 lg:p-10 text-fg-default flex flex-col font-sans">
+      <div className="glass-window flex min-h-[calc(100vh-3rem)] flex-1 flex-col overflow-hidden rounded-[24px] sm:min-h-[calc(100vh-5rem)]">
+        <Navbar onRefreshAll={() => fetchAllData(true)} isRefreshing={refreshing} />
 
       <div className="flex flex-1 overflow-hidden">
         <Sidebar
@@ -168,7 +169,7 @@ export const App: React.FC = () => {
           prCount={pullRequests.length}
         />
 
-        <main className="flex-1 overflow-y-auto bg-canvas-default">
+        <main className="flex-1 overflow-y-auto bg-transparent">
           {currentTab === 'dashboard' && (
             <DashboardPage
               repositories={repositories}
@@ -236,6 +237,7 @@ export const App: React.FC = () => {
 
           {currentTab === 'settings' && <SettingsPage />}
         </main>
+      </div>
       </div>
     </div>
   );

@@ -34,10 +34,10 @@ export const MetricCard: React.FC<MetricCardProps> = ({
   }
 
   return (
-    <div className={`bg-canvas-subtle p-5 rounded-lg border ${borderHighlight} transition-all duration-150 flex flex-col justify-between`}>
+    <div className={`glass-surface p-5 rounded-2xl ${borderHighlight} transition-all duration-150 flex flex-col justify-between`}>
       <div className="flex items-center justify-between">
         <span className="text-xs font-medium uppercase tracking-wider text-fg-muted font-mono">{label}</span>
-        <div className="p-2 rounded-md bg-canvas-default border border-border-default text-fg-muted">
+        <div className="p-2 rounded-xl bg-white/55 border border-white/70 text-fg-muted">
           {icon}
         </div>
       </div>

@@ -26,25 +26,25 @@ export const Navbar: React.FC<NavbarProps> = ({ onRefreshAll, isRefreshing }) =>
   }, []);
 
   return (
-    <header className="h-16 border-b border-border-default bg-canvas-subtle/80 backdrop-blur sticky top-0 z-30 flex items-center justify-between px-6">
+    <header className="h-[72px] border-b border-border-default bg-white/25 backdrop-blur sticky top-0 z-30 flex items-center justify-between px-5 sm:px-7">
       <div className="flex items-center gap-3">
-        <div className="h-9 w-9 rounded-lg bg-accent-primary/10 border border-accent-primary/30 flex items-center justify-center text-accent-primary shadow-sm">
+        <div className="h-10 w-10 rounded-xl bg-[#a66f4d] flex items-center justify-center text-white shadow-[0_8px_18px_rgba(115,72,45,.22)]">
           <ShieldCheck className="h-5 w-5" />
         </div>
         <div>
           <div className="flex items-center gap-2">
-            <span className="font-bold tracking-tight text-fg-default font-mono text-base">PR SENTINEL</span>
-            <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-accent-primary/20 text-accent-hover font-semibold">
+            <span className="font-semibold tracking-tight text-fg-default text-[15px]">PR Sentinel</span>
+            <span className="text-[10px] uppercase px-1.5 py-0.5 rounded-full bg-white/50 text-accent-hover font-semibold">
               v1.0
             </span>
           </div>
-          <p className="text-[11px] text-fg-muted font-sans hidden sm:block">Automated AI Pull Request Security & Quality Inspector</p>
+          <p className="text-[11px] text-fg-muted hidden sm:block">AI-powered code intelligence</p>
         </div>
       </div>
 
       <div className="flex items-center gap-3">
         {/* Backend status indicator */}
-        <div className="flex items-center gap-2 px-2.5 py-1 rounded-full text-xs font-mono bg-canvas-default border border-border-default">
+        <div className="flex items-center gap-2 px-3 py-1.5 rounded-full text-xs bg-white/45 border border-white/65 shadow-sm">
           <Activity className="h-3.5 w-3.5 text-fg-muted" />
           <span className="text-fg-muted">Backend:</span>
           {backendHealthy === null ? (

@@ -5,7 +5,6 @@ import {
   GitPullRequest,
   HeartPulse,
   Settings,
-  Sparkles,
 } from 'lucide-react';
 
 export type TabType = 'dashboard' | 'repositories' | 'pull-requests' | 'health' | 'settings' | 'review-details';
@@ -54,10 +53,10 @@ export const Sidebar: React.FC<SidebarProps> = ({
   ];
 
   return (
-    <aside className="w-64 border-r border-border-default bg-canvas-subtle flex flex-col justify-between shrink-0 min-h-[calc(100vh-4rem)]">
-      <div className="p-4 space-y-1">
-        <div className="text-[11px] font-mono uppercase text-fg-subtle px-3 py-2 font-semibold">
-          Platform
+    <aside className="w-[210px] border-r border-border-default bg-white/15 flex flex-col justify-between shrink-0">
+      <div className="p-4 space-y-2">
+        <div className="text-[10px] uppercase tracking-[0.16em] text-fg-subtle px-3 py-2 font-semibold">
+          Workspace
         </div>
 
         <nav className="space-y-1">
@@ -67,10 +66,10 @@ export const Sidebar: React.FC<SidebarProps> = ({
               <button
                 key={item.id}
                 onClick={() => onSelectTab(item.id)}
-                className={`w-full flex items-center justify-between px-3 py-2 rounded-md text-sm font-medium transition-colors ${
+                className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-[13px] font-medium transition-all ${
                   isActive
-                    ? 'bg-accent-primary/10 text-accent-hover font-semibold border-l-2 border-accent-primary'
-                    : 'text-fg-muted hover:text-fg-default hover:bg-border-muted/50'
+                    ? 'bg-white/65 text-accent-hover font-semibold shadow-sm'
+                    : 'text-fg-muted hover:text-fg-default hover:bg-white/35'
                 }`}
               >
                 <div className="flex items-center gap-2.5">
@@ -90,12 +89,6 @@ export const Sidebar: React.FC<SidebarProps> = ({
         </nav>
       </div>
 
-      <div className="p-4 border-t border-border-default bg-canvas-default/40">
-        <div className="flex items-center gap-2 text-xs text-fg-muted">
-          <Sparkles className="h-3.5 w-3.5 text-accent-primary shrink-0" />
-          <span className="truncate">Powered by Gemini 2.5 Flash</span>
-        </div>
-      </div>
     </aside>
   );
 };

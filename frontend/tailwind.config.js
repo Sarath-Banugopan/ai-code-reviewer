@@ -6,25 +6,25 @@ export default {
     extend: {
       colors: {
         canvas: {
-          default: '#0d1117',
-          subtle: '#161b22',
-          inset: '#010409',
+          default: '#f5f2ef',
+          subtle: 'rgba(255, 255, 255, 0.48)',
+          inset: 'rgba(255, 255, 255, 0.28)',
         },
         border: {
-          default: '#30363d',
-          muted: '#21262d',
-          subtle: 'rgba(240, 246, 252, 0.1)',
+          default: 'rgba(255, 255, 255, 0.7)',
+          muted: 'rgba(107, 92, 82, 0.16)',
+          subtle: 'rgba(255, 255, 255, 0.45)',
         },
         fg: {
-          default: '#e6edf3',
-          muted: '#848d97',
-          subtle: '#656c76',
+          default: '#1e293b',
+          muted: '#716b68',
+          subtle: '#9a918c',
         },
         accent: {
-          primary: '#2f81f7',
-          focus: '#388bfd',
-          hover: '#58a6ff',
-          subtle: '#121d2f',
+          primary: '#a66f4d',
+          focus: '#8f5b3e',
+          hover: '#74472f',
+          subtle: '#f1e4dc',
         },
         severity: {
           critical: '#f85149',
@@ -36,19 +36,16 @@ export default {
       },
       fontFamily: {
         mono: [
-          'ui-monospace',
-          'SFMono-Regular',
-          'SF Mono',
-          'Menlo',
-          'Consolas',
-          'Liberation Mono',
-          'monospace',
+          '"Helvetica Neue"',
+          'Helvetica',
+          'Arial',
+          'sans-serif',
         ],
         sans: [
           '-apple-system',
           'BlinkMacSystemFont',
+          '"Helvetica Neue"',
           'Segoe UI',
-          'Noto Sans',
           'Helvetica',
           'Arial',
           'sans-serif',
